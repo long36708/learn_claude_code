@@ -4,12 +4,18 @@
   "description": "学习和测试各种LLM代码能力的项目",
   "main": "scripts/llm.js",
   "scripts": {
-    "test": "node src/qwen/test_qwen.js",
+    "test:qwen-llm": "node src/qwen/test_qwen-llm.mjs",
     "test:openai": "node src/openai/test_openai.js",
     "test:google": "node src/google/llm.js",
     "start": "node scripts/llm.js"
   },
-  "keywords": ["llm", "claude", "openai", "qwen", "code"],
+  "keywords": [
+    "llm",
+    "claude",
+    "openai",
+    "qwen",
+    "code"
+  ],
   "author": "longmo",
   "license": "ISC",
   "engines": {
@@ -20,9 +26,8 @@
     "@ai-sdk/google": "^2.0.6",
     "@ai-sdk/openai": "^2.0.12",
     "@anthropic-ai/claude-code": "^1.0.77",
-    "ai": "^5.0.12",
-    "marked": "^16.1.2",
-    "marked-terminal": "^7.3.0",
+    "ai": "^4.x",
+    "qwen-ai-provider": "^0.1.1",
     "undici": "^7.13.0"
   }
 }
