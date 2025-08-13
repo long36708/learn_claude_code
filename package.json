@@ -1,15 +1,20 @@
 {
   "name": "learn_claude_code",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "学习和测试各种LLM代码能力的项目",
+  "main": "scripts/llm.js",
   "scripts": {
     "test": "node src/qwen/test_qwen.js",
-    "test:openai": "node src/openai/test_openai.js"
+    "test:openai": "node src/openai/test_openai.js",
+    "test:google": "node src/google/llm.js",
+    "start": "node scripts/llm.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["llm", "claude", "openai", "qwen", "code"],
+  "author": "longmo",
   "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "packageManager": "pnpm@10.14.0",
   "dependencies": {
     "@ai-sdk/google": "^2.0.6",
