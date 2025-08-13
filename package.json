@@ -1,0 +1,23 @@
+{
+  "name": "learn_claude_code",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node src/qwen/test_qwen.js",
+    "test:openai": "node src/openai/test_openai.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "dependencies": {
+    "@ai-sdk/google": "^2.0.6",
+    "@ai-sdk/openai": "^2.0.12",
+    "@anthropic-ai/claude-code": "^1.0.77",
+    "ai": "^5.0.12",
+    "marked": "^16.1.2",
+    "marked-terminal": "^7.3.0",
+    "undici": "^7.13.0"
+  }
+}
